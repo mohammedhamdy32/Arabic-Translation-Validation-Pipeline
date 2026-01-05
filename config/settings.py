@@ -24,7 +24,7 @@ class BasicCheckConfig:
 @dataclass
 class SemanticCheckConfig:
     """Configuration for semantic validation checks."""
-    min_semantic_similarity: float = 0.6
+    min_semantic_similarity: float = 0.85
     back_translation_enabled: bool = False
     min_bleu_score: float = 0.3
     qe_enabled: bool = False

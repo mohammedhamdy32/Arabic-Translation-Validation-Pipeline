@@ -55,3 +55,5 @@ htmlcov/
 .coverage
 .coverage.*
 .pytest_cache/
+output_2/
+translated_data/
